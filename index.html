@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BIBLIOTECA DIGITAL — U.E Juan José González</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <!-- Fondo -->
+  <div class="fondo"></div>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="wrap">
+      <nav>
+        <!-- Logo -->
+        <a class="logo" href="#inicio">
+          <img src="logo.jpeg" alt="Logo U.E" class="logo-img">
+          <div class="brand">BIBLIOTECA <span>DIGITAL J.J.T</span></div>
+        </a>
+        <div class="menu">
+          <a href="#colecciones">Colecciones</a>
+          <a href="#documentos">Documentos</a>
+          <a href="#acerca">Acerca</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="inicio" class="hero">
+    <div class="wrap">
+      <h1 class="headline anim-text">
+        <span>BIBLIOTECA DIGITAL</span> <br> 
+        UNIDAD EDUCATIVA <span class="accent">Juan José Torrez Gonzáles</span>
+      </h1>
+      <p class="subtitle">Organiza, comparte y aprende 📚</p>
+
+      <!-- Buscador -->
+      <div class="search-bar">
+        <input type="text" id="buscarLibro" placeholder="🔎 Buscar libro..." onkeyup="filtrarLibros()">
+      </div>
+
+      <!-- Carrusel -->
+      <section class="carousel">
+        <div class="carousel-track">
+          <img src="primero.jpeg" alt="Libro 1">
+          <a class="btn" href="https://drive.google.com/file/d/1id_-9st7A0aH-b9GIeBrm0lHPfQGi5X3/view?usp=drive_link" target="_blank">Ver</a>
+          <img src="segundo.jpeg" alt="Libro 2">
+          <a class="btn" href="https://drive.google.com/file/d/1_sepj_r6mg6UlEMBwXmBXeuKpNrjn_of/view?usp=drive_link" target="_blank">Ver</a>
+          <img src="tercero.jpeg" alt="Libro 3">
+          <a class="btn" href="https://drive.google.com/file/d/1keM1nRjBiXsiWZFgbKgrWlekKQ023pMf/view?usp=drive_link" target="_blank">Ver</a>
+          <img src="cuarto.jpeg"  alt="Libro 4">
+          <a class="btn" href="https://drive.google.com/file/d/1gM1OVCMkQlKKSaVKnoB7XIFe2W-S1RFp/view?usp=drive_link" target="_blank">Ver</a>
+          <img src="quinto.jpeg"  alt="Libro 5">
+          <a class="btn" href="https://drive.google.com/file/d/1g0goYTq6LIAEVRX024sLRYNWsLl_ckrt/view?usp=drive_link" target="_blank">Ver</a>
+          <img src="sexto.jpeg"   alt="Libro 6">
+          <a class="btn" href="https://drive.google.com/file/d/110PYgfx0fFA58L4Nw9yGNoJUuZda6pD7/view?usp=drive_link" target="_blank">Ver</a>
+        </div>
+      </section>
+
+      <!-- Colecciones -->
+      <section id="colecciones" class="card">
+        <h2 class="section-title">Colecciones por <span class="accent">Paralelos</span></h2>
+        <div class="grid">
+          <a href="https://drive.google.com/file/d/1enOnIyqePX78zLdyXnMRFWGLF3f8NLkQ/view" target="_blank">
+            <div class="tile">
+              <h4>1ro de Secundaria</h4>
+              <p>Lenguaje • Sociales • Matemática</p>
+            </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1KBv8rwt6VyNdMWnY1LBhjm7arkyqM6Zv/view?usp=drive_link" target="_blank">
+            <div class="tile">
+              <h4>2do de Secundaria</h4>
+              <p>Lecturas y guías PDF</p>
+            </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1M8TZvkxQOOrYv84zZy39EyKyGAmwJVQQ/view?usp=drive_link" target="_blank">
+            <div class="tile">
+              <h4>3ro de Secundaria</h4>
+              <p>Investigaciones y ensayos</p>
+            </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1ncBaFAVYSY4kX6ReboyqoyHgJbWmY7vM/view?usp=drive_link" target="_blank">
+          <div class="tile">
+            <h4>4to de Secundaria</h4>
+            <p>Proyectos interdisciplinarios</p>
+          </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1bIHQUZCYsgpTRJJkZ3fnwZWVZOM14KJQ/view?usp=sharing" target="_blank">
+          <div class="tile">
+            <h4>5to de Secundaria</h4>
+            <p>Resúmenes y mapas</p>
+          </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1U1Zp0TM5mdJ5gB5tnMggvRqbEUaKFn7e/view?usp=drive_link" target="_blank">
+          <div class="tile">
+            <h4>6to de Secundaria</h4>
+            <p>Monografías y finales</p>
+            </div>
+          </a>
+        
+      </section>
+
+      <!-- Documentos destacados -->
+      <section id="documentos" class="card">
+        <h2 class="section-title">Documentos <span class="accent">Destacados</span></h2>
+        <div class="docs" id="listaDocs">
+          <article class="doc">
+            <div class="thumb">📖</div>
+            <h4>Guía de Lectura</h4>
+            <a class="btn" href="https://drive.google.com/your-link" target="_blank">Ver</a>
+          </article>
+          <article class="doc">
+            <div class="thumb">📄</div>
+            <h4>Ensayo Sociales</h4>
+            <a class="btn" href="https://drive.google.com/your-link" target="_blank">Abrir</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Acerca -->
+      <section id="acerca" class="card">
+        <h2 class="section-title">Acerca del <span class="accent">Proyecto</span></h2>
+        <p>"La Biblioteca Digital permite a los estudiantes acceder a libros y materiales educativos desde cualquier dispositivo, en cualquier momento y lugar. Facilita el aprendizaje autónomo, la investigación y la consulta rápida de contenidos, fomentando la curiosidad y el conocimiento de manera práctica y organizada." 📱💻.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="credits">
+        <span>© 2025 Biblioteca Digital U.E Juan José Torrez Gonzáles</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Buscador -->
+  <script>
+    function filtrarLibros() {
+      const input = document.getElementById('buscarLibro').value.toLowerCase();
+      const docs = document.querySelectorAll('#listaDocs .doc');
+      docs.forEach(doc => {
+        const titulo = doc.querySelector('h4').textContent.toLowerCase();
+        doc.style.display = titulo.includes(input) ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
